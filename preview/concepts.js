@@ -1,0 +1,1 @@
+(()=>{document.querySelector('main').innerHTML='<header><a href="index.html#home">← 回練習室</a></header><h1>兩題完整預覽</h1><p>概念圖解收錄於完整包；此預覽不包含其他教材資產。</p>';})();

@@ -1,0 +1,14 @@
+name: App support / 使用支援
+description: Report a non-sensitive app issue. This is public.
+title: "[Spreek A2] "
+body:
+  - type: markdown
+    attributes:
+      value: "This is PUBLIC. Do not post personal details, receipts, passwords or recordings. 這是公開問題，請勿貼私人資料或錄音。"
+  - type: textarea
+    id: issue
+    attributes:
+      label: What happened? / 發生什麼問題？
+      description: App version, device model, interface language and steps only.
+    validations:
+      required: true

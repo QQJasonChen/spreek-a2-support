@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "kind": "sentence-queue",
+  "questionCount": 2,
+  "audioPolicy": "generated-nonofficial",
+  "source": "Only the selected original questions; sentence identity is text-based and never a fabricated audio timestamp.",
+  "items": [
+    {
+      "id": "m4-1:prompt:c288ff6b2a",
+      "questionId": "m4-1",
+      "stage": "prompt",
+      "text": "Hoe vaak gaat u zwemmen?",
+      "translation": "說你多常去游泳，並說和誰一起去。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-1:prompt:e2e11eb8cf",
+      "questionId": "m4-1",
+      "stage": "prompt",
+      "text": "Vertel ook met wie u gaat.",
+      "translation": "說你多常去游泳，並說和誰一起去。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-1:pause:think",
+      "questionId": "m4-1",
+      "stage": "pause",
+      "text": "",
+      "translation": "",
+      "pauseSeconds": 8,
+      "unit": "actual-pause"
+    },
+    {
+      "id": "m4-1:simple:3051dcc889",
+      "questionId": "m4-1",
+      "stage": "simple",
+      "text": "Ik zwem elke week.",
+      "translation": "我每週游泳。我和朋友一起去。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-1:simple:156be42164",
+      "questionId": "m4-1",
+      "stage": "simple",
+      "text": "Ik ga met een vriend.",
+      "translation": "我每週游泳。我和朋友一起去。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-1:natural:f49f3fb59e",
+      "questionId": "m4-1",
+      "stage": "natural",
+      "text": "Ik ga twee keer per week zwemmen.",
+      "translation": "我每週去游泳兩次。通常和一位朋友一起去。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-1:natural:ddc20aa01a",
+      "questionId": "m4-1",
+      "stage": "natural",
+      "text": "Meestal ga ik met een vriend.",
+      "translation": "我每週去游泳兩次。通常和一位朋友一起去。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-5:prompt:b9df2677c5",
+      "questionId": "m4-5",
+      "stage": "prompt",
+      "text": "Wat doen de kinderen op de foto?",
+      "translation": "根據圖片說孩子在做什麼，以及地點。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-5:prompt:72c05daa15",
+      "questionId": "m4-5",
+      "stage": "prompt",
+      "text": "Vertel ook waar zij zijn.",
+      "translation": "根據圖片說孩子在做什麼，以及地點。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-5:pause:think",
+      "questionId": "m4-5",
+      "stage": "pause",
+      "text": "",
+      "translation": "",
+      "pauseSeconds": 8,
+      "unit": "actual-pause"
+    },
+    {
+      "id": "m4-5:simple:5641dba524",
+      "questionId": "m4-5",
+      "stage": "simple",
+      "text": "De kinderen spelen met een bal.",
+      "translation": "孩子們在玩球。他們在公園。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-5:simple:a0663dccaa",
+      "questionId": "m4-5",
+      "stage": "simple",
+      "text": "Ze zijn in het park.",
+      "translation": "孩子們在玩球。他們在公園。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-5:natural:a246ede41f",
+      "questionId": "m4-5",
+      "stage": "natural",
+      "text": "De kinderen spelen voetbal in het park.",
+      "translation": "孩子們在公園踢足球。他們一起在草地上玩。",
+      "unit": "sentence"
+    },
+    {
+      "id": "m4-5:natural:5ee99062ff",
+      "questionId": "m4-5",
+      "stage": "natural",
+      "text": "Ze spelen samen op het gras.",
+      "translation": "孩子們在公園踢足球。他們一起在草地上玩。",
+      "unit": "sentence"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "review": "AI draft edited by Codex; no human teacher validation",
+  "lessons": [
+    {
+      "id": "m4-1",
+      "focusZh": "題目要兩個資訊：hoe vaak 問頻率，met wie 問同行者，兩者都要講清楚。",
+      "listenZh": "Hoe vaak 問「多常」，是頻率不是時間長度；met wie 問「和誰」，要說出同行的人。",
+      "chunks": [
+        {
+          "nl": "Ik zwem elke week.",
+          "zh": "我每週游泳。",
+          "roleZh": "回答頻率，elke week 表示每週規律。"
+        },
+        {
+          "nl": "Ik ga met een vriend.",
+          "zh": "我和一位朋友一起去。",
+          "roleZh": "回答同行者，met + 人表示和某人一起。"
+        }
+      ],
+      "grammar": [
+        {
+          "titleZh": "動詞在第二個成分",
+          "exampleNl": "Ik zwem elke week.",
+          "explainZh": "主詞 Ik 在第一位，動詞 zwem 緊接第二個成分；elke week 移到句尾當頻率成分。"
+        },
+        {
+          "titleZh": "met + 人表同行",
+          "exampleNl": "Ik ga met een vriend.",
+          "explainZh": "met een vriend 說和誰一起；若用代名詞選受詞形式，如 met hem、met haar。vriend 這個名詞本身不因 met 另變形式。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "elke week",
+          "zh": "每週",
+          "useZh": "放句尾表固定頻率，回答 hoe vaak。",
+          "easyNl": "soms / altijd",
+          "limitZh": "soms 只表有時，若被問每週幾次須補具體數字。"
+        },
+        {
+          "nl": "met een vriend",
+          "zh": "和一位朋友",
+          "useZh": "met + 人回答 met wie。",
+          "easyNl": "samen met een vriend",
+          "limitZh": "met 後必須接人，不能只說 met 就結束。"
+        },
+        {
+          "nl": "meestal",
+          "zh": "通常",
+          "useZh": "表習慣上多數如此，放動詞後。",
+          "easyNl": "vaak",
+          "limitZh": "meestal 非每次都如此，語氣比 altijd 弱。"
+        }
+      ],
+      "mistake": {
+        "wrongNl": "Ik zwem twee uur.",
+        "rightNl": "Ik zwem twee keer per week.",
+        "whyZh": "前句文法可成立，但只給時長，沒有回答頻率。兩次只是示範，也可說 elke zaterdag、soms 等合理頻率；若題目明問幾次才須具體次數。"
+      },
+      "transferZh": "改成「從不游泳，因為不會游泳」：說出頻率與原因，還要交代同行者嗎？",
+      "transferHintZh": "頻率用 nooit，原因可用 omdat ik niet kan zwemmen；沒有同行者時可說 ga met niemand。"
+    },
+    {
+      "id": "m4-5",
+      "focusZh": "看圖答兩點：孩子在做什麼（動作）與在哪裡（地點）。",
+      "listenZh": "看圖：wat doen de kinderen 問圖中動作，要注意玩球；waar zij zijn 問地點。",
+      "chunks": [
+        {
+          "nl": "De kinderen spelen met een bal.",
+          "zh": "孩子們玩一顆球。",
+          "roleZh": "回答 wat，說出圖中的動作。"
+        },
+        {
+          "nl": "Ze zijn in het park.",
+          "zh": "他們在公園裡。",
+          "roleZh": "回答 waar，說出所在的地點。"
+        }
+      ],
+      "grammar": [
+        {
+          "titleZh": "複數主詞動詞用原形",
+          "exampleNl": "De kinderen spelen met een bal.",
+          "explainZh": "主詞是複數 kinderen，動詞用原形 spelen，不加 t。"
+        },
+        {
+          "titleZh": "zijn + in 表位置",
+          "exampleNl": "Ze zijn in het park.",
+          "explainZh": "表位置用 zijn + in het park；in 表在公園範圍內。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "spelen",
+          "zh": "玩耍",
+          "useZh": "主詞複數用原形 spelen。",
+          "easyNl": "voetballen",
+          "limitZh": "複數主詞不能加 t 變 speelt。"
+        },
+        {
+          "nl": "met een bal",
+          "zh": "用球",
+          "useZh": "說玩什麼球類或玩具。",
+          "easyNl": "met de bal",
+          "limitZh": "只說 bal 太簡，須有動作動詞。"
+        },
+        {
+          "nl": "in het park",
+          "zh": "在公園",
+          "useZh": "in + 地點表位置。",
+          "easyNl": "op het gras",
+          "limitZh": "in 表在範圍內，op 表在表面上。"
+        }
+      ],
+      "mistake": {
+        "wrongNl": "De kinderen speelt met een bal.",
+        "rightNl": "De kinderen spelen met een bal.",
+        "whyZh": "主詞是複數 kinderen，動詞要用原形 spelen，不加 t。"
+      },
+      "transferZh": "把活動說得更具體，明確說男孩在踢球。",
+      "transferHintZh": "用 voetballen 或 voetbal spelen，主詞換成 de jongen，動詞加 t 變 speelt。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "m4-1": {
+    "prompt": "Hoe vaak gaat u zwemmen? Vertel ook met wie u gaat.",
+    "promptZh": "說你多常去游泳，並說和誰一起去。",
+    "officialRows": [],
+    "source": "原創練習題幹",
+    "simple": "Ik zwem elke week. Ik ga met een vriend.",
+    "simpleZh": "我每週游泳。我和朋友一起去。",
+    "natural": "Ik ga twee keer per week zwemmen. Meestal ga ik met een vriend.",
+    "naturalZh": "我每週去游泳兩次。通常和一位朋友一起去。"
+  },
+  "m4-5": {
+    "prompt": "Wat doen de kinderen op de foto? Vertel ook waar zij zijn.",
+    "promptZh": "根據圖片說孩子在做什麼，以及地點。",
+    "officialRows": [],
+    "source": "原創練習題幹",
+    "simple": "De kinderen spelen met een bal. Ze zijn in het park.",
+    "simpleZh": "孩子們在玩球。他們在公園。",
+    "natural": "De kinderen spelen voetbal in het park. Ze spelen samen op het gras.",
+    "naturalZh": "孩子們在公園踢足球。他們一起在草地上玩。"
+  }
+}

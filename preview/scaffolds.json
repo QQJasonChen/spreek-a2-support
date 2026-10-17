@@ -1,0 +1,46 @@
+{
+  "workshop": {
+    "id": "workshop-dit",
+    "baseNl": "Ik eet dit meestal tijdens de lunch.",
+    "subjectNl": "Ik",
+    "verbNl": "eet",
+    "tailNl": "dit meestal tijdens de lunch",
+    "subjectZh": "誰在吃？我＝Ik。",
+    "verbZh": "吃的原形是 eten。Ik 的現在式用 eet。",
+    "tailZh": "吃什麼：dit（這個）；多常：meestal（通常）；何時：tijdens de lunch（午餐時）。",
+    "frontNl": "Dit",
+    "frontedNl": "Dit eet ik meestal tijdens de lunch.",
+    "orderZh": "Dit 是受詞，ik 才是主詞。把吃的東西放句首後，變位動詞 eet 仍在第二個成分，所以接 eet ik。第二個成分不等於第二個單字。",
+    "practiceZh": "先換一個位置：把午餐換成早餐，保留 Ik eet… 的基本順序，再練 Dit eet ik…。"
+  },
+  "questions": [
+    {
+      "id": "m4-1",
+      "baseNl": "Ik ga met een vriend.",
+      "subjectNl": "Ik",
+      "verbNl": "ga",
+      "tailNl": "met een vriend",
+      "subjectZh": "這一句做動作的人／談論的事物是 Ik；先把它放在句首。",
+      "verbZh": "這句的主詞是 Ik，用 ga。它的不定詞是 gaan，放進句子時要配合主詞變位。",
+      "tailZh": "Ik ga met een vriend.＝我和一位朋友一起去。（回答同行者，met + 人表示和某人一起。）",
+      "frontNl": "",
+      "frontedNl": "",
+      "orderZh": "先用主詞開頭說完整，熟悉後再學其他語序。",
+      "practiceZh": "先蓋住句子，照「主詞、動詞、補內容」各說一遍；再回來對照本題要求。"
+    },
+    {
+      "id": "m4-5",
+      "baseNl": "De kinderen spelen met een bal.",
+      "subjectNl": "De kinderen",
+      "verbNl": "spelen",
+      "tailNl": "met een bal",
+      "subjectZh": "這一句做動作的人／談論的事物是 De kinderen；先把它放在句首。",
+      "verbZh": "這句的主詞是 De kinderen，用 spelen。先練這個已配好主詞的動詞形式。",
+      "tailZh": "De kinderen spelen met een bal.＝孩子們玩一顆球。（回答 wat，說出圖中的動作。）",
+      "frontNl": "",
+      "frontedNl": "",
+      "orderZh": "先用主詞開頭說完整，熟悉後再學其他語序。",
+      "practiceZh": "先蓋住句子，照「主詞、動詞、補內容」各說一遍；再回來對照本題要求。"
+    }
+  ]
+}

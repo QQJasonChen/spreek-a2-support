@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "9198fd986b47d0637e",
+      "nl": "Hoe vaak gaat u zwemmen? Vertel ook met wie u gaat.",
+      "meaningZh": "說你多常去游泳，並說和誰一起去。",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 題幹",
+      "kind": "題幹",
+      "questionId": "m4-1",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "media/audio/mock_m4_1_p.mp3",
+      "audio2": ""
+    },
+    {
+      "id": "fa2224db8709ee071f",
+      "nl": "Hoe vaak gaat u zwemmen?",
+      "meaningZh": "",
+      "contextZh": "說你多常去游泳，並說和誰一起去。",
+      "source": "每週游泳幾次 · 題幹",
+      "kind": "題幹",
+      "questionId": "m4-1",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "fdb80d3fdd47669083",
+      "nl": "Vertel ook met wie u gaat.",
+      "meaningZh": "",
+      "contextZh": "說你多常去游泳，並說和誰一起去。",
+      "source": "每週游泳幾次 · 題幹",
+      "kind": "題幹",
+      "questionId": "m4-1",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "0bfa1709e9e5b896db",
+      "nl": "Ik zwem elke week. Ik ga met een vriend.",
+      "meaningZh": "我每週游泳。 我和朋友一起去。",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 簡單版",
+      "kind": "簡單版",
+      "questionId": "m4-1",
+      "grammar": [
+        {
+          "titleZh": "動詞在第二個成分",
+          "exampleNl": "Ik zwem elke week.",
+          "explainZh": "主詞 Ik 在第一位，動詞 zwem 緊接第二個成分；elke week 移到句尾當頻率成分。"
+        },
+        {
+          "titleZh": "met + 人表同行",
+          "exampleNl": "Ik ga met een vriend.",
+          "explainZh": "met een vriend 說和誰一起；若用代名詞選受詞形式，如 met hem、met haar。vriend 這個名詞本身不因 met 另變形式。"
+        }
+      ],
+      "chunks": [
+        {
+          "nl": "Ik zwem elke week.",
+          "zh": "我每週游泳。",
+          "roleZh": "回答頻率，elke week 表示每週規律。"
+        },
+        {
+          "nl": "Ik ga met een vriend.",
+          "zh": "我和一位朋友一起去。",
+          "roleZh": "回答同行者，met + 人表示和某人一起。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "elke week",
+          "zh": "每週",
+          "useZh": "放句尾表固定頻率，回答 hoe vaak。",
+          "easyNl": "soms / altijd",
+          "limitZh": "soms 只表有時，若被問每週幾次須補具體數字。"
+        },
+        {
+          "nl": "met een vriend",
+          "zh": "和一位朋友",
+          "useZh": "met + 人回答 met wie。",
+          "easyNl": "samen met een vriend",
+          "limitZh": "met 後必須接人，不能只說 met 就結束。"
+        }
+      ],
+      "audio1": "media/audio/mock_m4_1_s.mp3",
+      "audio2": ""
+    },
+    {
+      "id": "34c4d5f9c7334760b0",
+      "nl": "Ik zwem elke week.",
+      "meaningZh": "我每週游泳。",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 簡單版",
+      "kind": "簡單版",
+      "questionId": "m4-1",
+      "grammar": [
+        {
+          "titleZh": "動詞在第二個成分",
+          "exampleNl": "Ik zwem elke week.",
+          "explainZh": "主詞 Ik 在第一位，動詞 zwem 緊接第二個成分；elke week 移到句尾當頻率成分。"
+        }
+      ],
+      "chunks": [
+        {
+          "nl": "Ik zwem elke week.",
+          "zh": "我每週游泳。",
+          "roleZh": "回答頻率，elke week 表示每週規律。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "elke week",
+          "zh": "每週",
+          "useZh": "放句尾表固定頻率，回答 hoe vaak。",
+          "easyNl": "soms / altijd",
+          "limitZh": "soms 只表有時，若被問每週幾次須補具體數字。"
+        }
+      ],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "49a70661ea0da14c6f",
+      "nl": "Ik ga met een vriend.",
+      "meaningZh": "我和朋友一起去。",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 簡單版",
+      "kind": "簡單版",
+      "questionId": "m4-1",
+      "grammar": [
+        {
+          "titleZh": "met + 人表同行",
+          "exampleNl": "Ik ga met een vriend.",
+          "explainZh": "met een vriend 說和誰一起；若用代名詞選受詞形式，如 met hem、met haar。vriend 這個名詞本身不因 met 另變形式。"
+        }
+      ],
+      "chunks": [
+        {
+          "nl": "Ik ga met een vriend.",
+          "zh": "我和一位朋友一起去。",
+          "roleZh": "回答同行者，met + 人表示和某人一起。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "met een vriend",
+          "zh": "和一位朋友",
+          "useZh": "met + 人回答 met wie。",
+          "easyNl": "samen met een vriend",
+          "limitZh": "met 後必須接人，不能只說 met 就結束。"
+        }
+      ],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "2dca524e537b6da315",
+      "nl": "Ik ga twee keer per week zwemmen. Meestal ga ik met een vriend.",
+      "meaningZh": "我每週去游泳兩次。通常和一位朋友一起去。",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 自然版",
+      "kind": "自然版",
+      "questionId": "m4-1",
+      "grammar": [],
+      "chunks": [],
+      "words": [
+        {
+          "nl": "met een vriend",
+          "zh": "和一位朋友",
+          "useZh": "met + 人回答 met wie。",
+          "easyNl": "samen met een vriend",
+          "limitZh": "met 後必須接人，不能只說 met 就結束。"
+        },
+        {
+          "nl": "meestal",
+          "zh": "通常",
+          "useZh": "表習慣上多數如此，放動詞後。",
+          "easyNl": "vaak",
+          "limitZh": "meestal 非每次都如此，語氣比 altijd 弱。"
+        }
+      ],
+      "audio1": "media/audio/mock_m4_1_a.mp3",
+      "audio2": ""
+    },
+    {
+      "id": "916422c44598209768",
+      "nl": "Ik ga twee keer per week zwemmen.",
+      "meaningZh": "我每週去游泳兩次。",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 自然版",
+      "kind": "自然版",
+      "questionId": "m4-1",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "f4cb9dc8649f90c898",
+      "nl": "Meestal ga ik met een vriend.",
+      "meaningZh": "通常和一位朋友一起去。",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 自然版",
+      "kind": "自然版",
+      "questionId": "m4-1",
+      "grammar": [],
+      "chunks": [],
+      "words": [
+        {
+          "nl": "met een vriend",
+          "zh": "和一位朋友",
+          "useZh": "met + 人回答 met wie。",
+          "easyNl": "samen met een vriend",
+          "limitZh": "met 後必須接人，不能只說 met 就結束。"
+        },
+        {
+          "nl": "meestal",
+          "zh": "通常",
+          "useZh": "表習慣上多數如此，放動詞後。",
+          "easyNl": "vaak",
+          "limitZh": "meestal 非每次都如此，語氣比 altijd 弱。"
+        }
+      ],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "aaf0c7df50e401fbd2",
+      "nl": "Ik ga nooit zwemmen, want ik kan niet zwemmen. Ik ga dus met niemand.",
+      "meaningZh": "",
+      "contextZh": "",
+      "source": "每週游泳幾次 · 換條件",
+      "kind": "換條件",
+      "questionId": "m4-1",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "media/audio/mock_m4_1_v.mp3",
+      "audio2": ""
+    },
+    {
+      "id": "f08a5f24226518d314",
+      "nl": "Wat doen de kinderen op de foto? Vertel ook waar zij zijn.",
+      "meaningZh": "根據圖片說孩子在做什麼，以及地點。",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 題幹",
+      "kind": "題幹",
+      "questionId": "m4-5",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "media/audio/mock_m4_5_p.mp3",
+      "audio2": ""
+    },
+    {
+      "id": "6d496ca6f7e7a0db63",
+      "nl": "Wat doen de kinderen op de foto?",
+      "meaningZh": "",
+      "contextZh": "根據圖片說孩子在做什麼，以及地點。",
+      "source": "孩子在公園玩球 · 題幹",
+      "kind": "題幹",
+      "questionId": "m4-5",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "937b0a732f0ff236c3",
+      "nl": "Vertel ook waar zij zijn.",
+      "meaningZh": "",
+      "contextZh": "根據圖片說孩子在做什麼，以及地點。",
+      "source": "孩子在公園玩球 · 題幹",
+      "kind": "題幹",
+      "questionId": "m4-5",
+      "grammar": [],
+      "chunks": [],
+      "words": [],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "487541ed6eb4d3a399",
+      "nl": "De kinderen spelen met een bal. Ze zijn in het park.",
+      "meaningZh": "孩子們在玩球。 他們在公園。",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 簡單版",
+      "kind": "簡單版",
+      "questionId": "m4-5",
+      "grammar": [
+        {
+          "titleZh": "複數主詞動詞用原形",
+          "exampleNl": "De kinderen spelen met een bal.",
+          "explainZh": "主詞是複數 kinderen，動詞用原形 spelen，不加 t。"
+        },
+        {
+          "titleZh": "zijn + in 表位置",
+          "exampleNl": "Ze zijn in het park.",
+          "explainZh": "表位置用 zijn + in het park；in 表在公園範圍內。"
+        }
+      ],
+      "chunks": [
+        {
+          "nl": "De kinderen spelen met een bal.",
+          "zh": "孩子們玩一顆球。",
+          "roleZh": "回答 wat，說出圖中的動作。"
+        },
+        {
+          "nl": "Ze zijn in het park.",
+          "zh": "他們在公園裡。",
+          "roleZh": "回答 waar，說出所在的地點。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "spelen",
+          "zh": "玩耍",
+          "useZh": "主詞複數用原形 spelen。",
+          "easyNl": "voetballen",
+          "limitZh": "複數主詞不能加 t 變 speelt。"
+        },
+        {
+          "nl": "met een bal",
+          "zh": "用球",
+          "useZh": "說玩什麼球類或玩具。",
+          "easyNl": "met de bal",
+          "limitZh": "只說 bal 太簡，須有動作動詞。"
+        },
+        {
+          "nl": "in het park",
+          "zh": "在公園",
+          "useZh": "in + 地點表位置。",
+          "easyNl": "op het gras",
+          "limitZh": "in 表在範圍內，op 表在表面上。"
+        }
+      ],
+      "audio1": "media/audio/mock_m4_5_s.mp3",
+      "audio2": ""
+    },
+    {
+      "id": "09956c1cca5c0adf83",
+      "nl": "De kinderen spelen met een bal.",
+      "meaningZh": "孩子們在玩球。",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 簡單版",
+      "kind": "簡單版",
+      "questionId": "m4-5",
+      "grammar": [
+        {
+          "titleZh": "複數主詞動詞用原形",
+          "exampleNl": "De kinderen spelen met een bal.",
+          "explainZh": "主詞是複數 kinderen，動詞用原形 spelen，不加 t。"
+        }
+      ],
+      "chunks": [
+        {
+          "nl": "De kinderen spelen met een bal.",
+          "zh": "孩子們玩一顆球。",
+          "roleZh": "回答 wat，說出圖中的動作。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "spelen",
+          "zh": "玩耍",
+          "useZh": "主詞複數用原形 spelen。",
+          "easyNl": "voetballen",
+          "limitZh": "複數主詞不能加 t 變 speelt。"
+        },
+        {
+          "nl": "met een bal",
+          "zh": "用球",
+          "useZh": "說玩什麼球類或玩具。",
+          "easyNl": "met de bal",
+          "limitZh": "只說 bal 太簡，須有動作動詞。"
+        }
+      ],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "05023fff3c0de45594",
+      "nl": "Ze zijn in het park.",
+      "meaningZh": "他們在公園。",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 簡單版",
+      "kind": "簡單版",
+      "questionId": "m4-5",
+      "grammar": [
+        {
+          "titleZh": "zijn + in 表位置",
+          "exampleNl": "Ze zijn in het park.",
+          "explainZh": "表位置用 zijn + in het park；in 表在公園範圍內。"
+        }
+      ],
+      "chunks": [
+        {
+          "nl": "Ze zijn in het park.",
+          "zh": "他們在公園裡。",
+          "roleZh": "回答 waar，說出所在的地點。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "in het park",
+          "zh": "在公園",
+          "useZh": "in + 地點表位置。",
+          "easyNl": "op het gras",
+          "limitZh": "in 表在範圍內，op 表在表面上。"
+        }
+      ],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "5e1066c7656382328b",
+      "nl": "De kinderen spelen voetbal in het park. Ze spelen samen op het gras.",
+      "meaningZh": "孩子們在公園踢足球。他們一起在草地上玩。",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 自然版",
+      "kind": "自然版",
+      "questionId": "m4-5",
+      "grammar": [],
+      "chunks": [],
+      "words": [
+        {
+          "nl": "spelen",
+          "zh": "玩耍",
+          "useZh": "主詞複數用原形 spelen。",
+          "easyNl": "voetballen",
+          "limitZh": "複數主詞不能加 t 變 speelt。"
+        },
+        {
+          "nl": "in het park",
+          "zh": "在公園",
+          "useZh": "in + 地點表位置。",
+          "easyNl": "op het gras",
+          "limitZh": "in 表在範圍內，op 表在表面上。"
+        }
+      ],
+      "audio1": "media/audio/mock_m4_5_a.mp3",
+      "audio2": ""
+    },
+    {
+      "id": "bb032812cb076ae3ce",
+      "nl": "De kinderen spelen voetbal in het park.",
+      "meaningZh": "孩子們在公園踢足球。",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 自然版",
+      "kind": "自然版",
+      "questionId": "m4-5",
+      "grammar": [],
+      "chunks": [],
+      "words": [
+        {
+          "nl": "spelen",
+          "zh": "玩耍",
+          "useZh": "主詞複數用原形 spelen。",
+          "easyNl": "voetballen",
+          "limitZh": "複數主詞不能加 t 變 speelt。"
+        },
+        {
+          "nl": "in het park",
+          "zh": "在公園",
+          "useZh": "in + 地點表位置。",
+          "easyNl": "op het gras",
+          "limitZh": "in 表在範圍內，op 表在表面上。"
+        }
+      ],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "461ee81a1a523e9f48",
+      "nl": "Ze spelen samen op het gras.",
+      "meaningZh": "他們一起在草地上玩。",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 自然版",
+      "kind": "自然版",
+      "questionId": "m4-5",
+      "grammar": [],
+      "chunks": [],
+      "words": [
+        {
+          "nl": "spelen",
+          "zh": "玩耍",
+          "useZh": "主詞複數用原形 spelen。",
+          "easyNl": "voetballen",
+          "limitZh": "複數主詞不能加 t 變 speelt。"
+        }
+      ],
+      "audio1": "",
+      "audio2": ""
+    },
+    {
+      "id": "cbe5de01a33f3e01ed",
+      "nl": "De jongen schopt tegen de bal. De kinderen spelen in het park.",
+      "meaningZh": "",
+      "contextZh": "",
+      "source": "孩子在公園玩球 · 換條件",
+      "kind": "換條件",
+      "questionId": "m4-5",
+      "grammar": [],
+      "chunks": [],
+      "words": [
+        {
+          "nl": "spelen",
+          "zh": "玩耍",
+          "useZh": "主詞複數用原形 spelen。",
+          "easyNl": "voetballen",
+          "limitZh": "複數主詞不能加 t 變 speelt。"
+        },
+        {
+          "nl": "in het park",
+          "zh": "在公園",
+          "useZh": "in + 地點表位置。",
+          "easyNl": "op het gras",
+          "limitZh": "in 表在範圍內，op 表在表面上。"
+        }
+      ],
+      "audio1": "media/audio/mock_m4_5_v.mp3",
+      "audio2": ""
+    }
+  ],
+  "notes": []
+}

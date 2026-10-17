@@ -1,0 +1,56 @@
+{
+  "path": "media/listening/preview2.mp3",
+  "originalPath": "media/listening/preview2.mp3",
+  "audioPath": "media/listening/preview2-audio-only.mp3",
+  "duration": 50.68,
+  "pauseSeconds": 8,
+  "cueStyle": "language-neutral-exact-recordings-v1",
+  "cueLegend": {
+    "question": {
+      "zh": "短高音：下一題",
+      "en": "Short high tone: next question"
+    },
+    "simple": {
+      "zh": "單音：簡單版",
+      "en": "Single tone: simple example"
+    },
+    "natural": {
+      "zh": "雙音：自然版",
+      "en": "Double tone: natural example"
+    }
+  },
+  "chapters": [
+    {
+      "id": "m4-1",
+      "title": "每週游泳幾次",
+      "exam": 4,
+      "isOriginal": true,
+      "hasImages": false,
+      "start": 0.0,
+      "promptEnd": 4.7,
+      "simpleStart": 12.95,
+      "naturalStart": 18.3,
+      "end": 25.02,
+      "promptStart": 0.3,
+      "simpleEnd": 16.95,
+      "naturalEnd": 23.02
+    },
+    {
+      "id": "m4-5",
+      "title": "孩子在公園玩球",
+      "exam": 4,
+      "isOriginal": true,
+      "hasImages": true,
+      "start": 25.02,
+      "promptEnd": 29.8,
+      "simpleStart": 38.05,
+      "naturalStart": 43.48,
+      "end": 50.68,
+      "promptStart": 25.32,
+      "simpleEnd": 42.13,
+      "naturalEnd": 48.68
+    }
+  ],
+  "sourcePolicy": "Assembled directly from exact prompt, minimal and answer recordings for the selected original questions. Nonverbal cues are owned FFmpeg sine tones. No Chinese spoken navigation is included. Existing generated voices used at the user’s direction; source recorded, not independently cleared.",
+  "timingSemantics": "Exact decoded mono 24000 Hz PCM frame positions; sentence queue identities and independent sentence clips are unchanged."
+}

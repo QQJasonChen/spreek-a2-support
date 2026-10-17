@@ -1,0 +1,486 @@
+{
+  "official": [],
+  "extensions": [],
+  "traps": [
+    [
+      "Hoe vaak gaat u zwemmen? Vertel ook met wie u gaat.",
+      [
+        "游泳頻率",
+        "同行者"
+      ],
+      "Hoe vaak 不規定一定是兩次；elke zaterdag、soms、nooit 都可表達不同習慣。若不游泳，可補 Ik ga met niemand 或說明不去的原因；不要硬編同行者。"
+    ],
+    [
+      "Wat doen de kinderen op de foto? Vertel ook waar zij zijn.",
+      [
+        "玩球／踢球",
+        "公園／草地"
+      ],
+      "voetballen、voetbal spelen、met een bal spelen 都可。圖片無法證明他們每天練習，不要把自己編的頻率當可見事實。"
+    ]
+  ],
+  "repairs": [
+    [
+      "原創題修正",
+      "Ik zwem twee uur.",
+      "Ik zwem twee keer per week.",
+      "前句文法可成立，但只給時長，沒有回答頻率。兩次只是示範，也可說 elke zaterdag、soms 等合理頻率；若題目明問幾次才須具體次數。"
+    ],
+    [
+      "原創題修正",
+      "De kinderen speelt met een bal.",
+      "De kinderen spelen met een bal.",
+      "主詞是複數 kinderen，動詞要用原形 spelen，不加 t。"
+    ]
+  ],
+  "phrases": [
+    [
+      "Ik zwem elke week. Ik ga met een vriend.",
+      "我每週游泳。 我和朋友一起去。",
+      "每週游泳幾次"
+    ],
+    [
+      "De kinderen spelen met een bal. Ze zijn in het park.",
+      "孩子們在玩球。 他們在公園。",
+      "孩子在公園玩球"
+    ]
+  ],
+  "rescueAnswers": {
+    "m4-1": {
+      "parts": [
+        "Ik zwem elke week.",
+        "Ik ga met een vriend."
+      ],
+      "translations": [
+        "我每週游泳。",
+        "我和朋友一起去。"
+      ],
+      "note": "Hoe vaak 不規定一定是兩次；elke zaterdag、soms、nooit 都可表達不同習慣。若不游泳，可補 Ik ga met niemand 或說明不去的原因；不要硬編同行者。 簡單版先讓每個要求都有一句，不必換成較難的同義詞。",
+      "thoughts": [
+        {
+          "title": "先抓這題的要求",
+          "text": "說你多常去游泳，並說和誰一起去。 必答資訊：游泳頻率、同行者。"
+        },
+        {
+          "title": "不會難字，先這樣拆",
+          "text": "Ik zwem elke week.／Ik ga met een vriend.。分開說也可以，不要因為想接長句而漏答。"
+        },
+        {
+          "title": "會單字後再補什麼",
+          "text": "Hoe vaak 不規定一定是兩次；elke zaterdag、soms、nooit 都可表達不同習慣。若不游泳，可補 Ik ga met niemand 或說明不去的原因；不要硬編同行者。"
+        },
+        {
+          "title": "說完怎麼確認",
+          "text": "把剛才的錄音逐項對照「游泳頻率／同行者」。每項找到一句實際說出的內容；只在心裡想到不算。再試：改成從不游泳，因為不會游泳。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "zwemmen",
+          "zh": "游泳"
+        },
+        {
+          "nl": "elke week",
+          "zh": "每週"
+        },
+        {
+          "nl": "alleen",
+          "zh": "獨自"
+        }
+      ]
+    },
+    "m4-5": {
+      "parts": [
+        "De kinderen spelen met een bal.",
+        "Ze zijn in het park."
+      ],
+      "translations": [
+        "孩子們在玩球。",
+        "他們在公園。"
+      ],
+      "note": "voetballen、voetbal spelen、met een bal spelen 都可。圖片無法證明他們每天練習，不要把自己編的頻率當可見事實。 簡單版先讓每個要求都有一句，不必換成較難的同義詞。",
+      "thoughts": [
+        {
+          "title": "先抓這題的要求",
+          "text": "根據圖片說孩子在做什麼，以及地點。 必答資訊：玩球／踢球、公園／草地。"
+        },
+        {
+          "title": "不會難字，先這樣拆",
+          "text": "De kinderen spelen met een bal.／Ze zijn in het park.。分開說也可以，不要因為想接長句而漏答。"
+        },
+        {
+          "title": "會單字後再補什麼",
+          "text": "voetballen、voetbal spelen、met een bal spelen 都可。圖片無法證明他們每天練習，不要把自己編的頻率當可見事實。"
+        },
+        {
+          "title": "說完怎麼確認",
+          "text": "把剛才的錄音逐項對照「玩球／踢球／公園／草地」。每項找到一句實際說出的內容；只在心裡想到不算。再試：把活動說具體一點，加入男孩踢球。"
+        }
+      ],
+      "words": [
+        {
+          "nl": "de bal",
+          "zh": "球"
+        },
+        {
+          "nl": "het gras",
+          "zh": "草地"
+        },
+        {
+          "nl": "samen",
+          "zh": "一起"
+        }
+      ]
+    }
+  },
+  "toolkit": {
+    "templates": [
+      {
+        "id": "t3",
+        "name": "頻率＋活動",
+        "pattern": "Ik … [frequentie]. Dan [werkwoord] ik … .",
+        "live": "Ik neem {frequentie} pauze. Dan drink ik {drank}.",
+        "zhPattern": "我{frequentie}休息。那時我喝{drank}。",
+        "slots": [
+          {
+            "key": "frequentie",
+            "label": "休息頻率",
+            "choices": [
+              {
+                "nl": "elke dag",
+                "zh": "每天"
+              },
+              {
+                "nl": "twee keer per dag",
+                "zh": "每天兩次"
+              },
+              {
+                "nl": "soms",
+                "zh": "有時"
+              }
+            ]
+          },
+          {
+            "key": "drank",
+            "label": "休息時喝什麼",
+            "choices": [
+              {
+                "nl": "water",
+                "zh": "水"
+              },
+              {
+                "nl": "thee",
+                "zh": "茶"
+              },
+              {
+                "nl": "koffie",
+                "zh": "咖啡"
+              }
+            ]
+          }
+        ],
+        "example": "Ik neem elke dag pauze. Dan drink ik water.",
+        "translation": "我每天休息。那時我喝水。",
+        "note": "Dan 放句首，後面是 drink ik，不是 ik drink。hoe vaak 是頻率，不是休息多久。",
+        "ids": [
+          "m4-1"
+        ],
+        "core": true
+      }
+    ],
+    "words": [
+      {
+        "id": "preview-word-1",
+        "nl": "elke week",
+        "zh": "每週",
+        "group": "兩題預覽",
+        "priority": 1,
+        "example": "Ik zwem elke week. Ik ga met een vriend.",
+        "translation": "我每週去游泳兩次。通常和一位朋友一起去。",
+        "note": "放句尾表固定頻率，回答 hoe vaak。"
+      },
+      {
+        "id": "preview-word-2",
+        "nl": "met een vriend",
+        "zh": "和一位朋友",
+        "group": "兩題預覽",
+        "priority": 1,
+        "example": "Ik zwem elke week. Ik ga met een vriend.",
+        "translation": "我每週去游泳兩次。通常和一位朋友一起去。",
+        "note": "met + 人回答 met wie。"
+      },
+      {
+        "id": "preview-word-3",
+        "nl": "spelen",
+        "zh": "玩耍",
+        "group": "兩題預覽",
+        "priority": 1,
+        "example": "De kinderen spelen met een bal. Ze zijn in het park.",
+        "translation": "孩子們在公園踢足球。他們一起在草地上玩。",
+        "note": "主詞複數用原形 spelen。"
+      },
+      {
+        "id": "preview-word-4",
+        "nl": "met een bal",
+        "zh": "用球",
+        "group": "兩題預覽",
+        "priority": 1,
+        "example": "De kinderen spelen met een bal. Ze zijn in het park.",
+        "translation": "孩子們在公園踢足球。他們一起在草地上玩。",
+        "note": "說玩什麼球類或玩具。"
+      }
+    ],
+    "contrasts": [
+      {
+        "a": "waar",
+        "b": "wanneer",
+        "rule": "哪裡 vs 何時：地點和時間要分開。",
+        "good": "Ik koop brood in de supermarkt. Ik doe dat op zaterdag.",
+        "zh": "我在超市買麵包。我星期六買。"
+      },
+      {
+        "a": "hoe vaak",
+        "b": "hoe lang",
+        "rule": "多常 vs 多久：頻率和持續時間不同。",
+        "good": "Ik neem twee keer per dag pauze. Mijn pauze duurt tien minuten.",
+        "zh": "我每天休息兩次。我的休息時間是十分鐘。"
+      },
+      {
+        "a": "liever",
+        "b": "vaker",
+        "rule": "比較喜歡 vs 比較常：偏好不等於頻率。",
+        "good": "Ik drink liever melk. Ik drink vaker water.",
+        "zh": "我比較喜歡喝牛奶。我比較常喝水。"
+      },
+      {
+        "a": "want",
+        "b": "omdat",
+        "rule": "都能說因為，但語序不同；卡住可用兩個短句。",
+        "good": "Ik leer thuis, want het is rustig. Ik leer thuis, omdat het rustig is.",
+        "zh": "我在家學習，因為很安靜。兩句意思相近，動詞位置不同。"
+      },
+      {
+        "a": "na",
+        "b": "naar",
+        "rule": "之後 vs 去某處：一個字母會改變意思。",
+        "good": "Na het werk ga ik naar huis.",
+        "zh": "下班後，我回家。"
+      },
+      {
+        "a": "muziek maken",
+        "b": "naar muziek luisteren",
+        "rule": "演奏／創作 vs 聆聽：活動本身不同。",
+        "good": "Ik maak geen muziek. Ik luister wel graag naar muziek.",
+        "zh": "我不演奏音樂。但我喜歡聽音樂。"
+      },
+      {
+        "a": "niet",
+        "b": "geen",
+        "rule": "這裡先記常用搭配；並非單靠詞性判斷全部情況。",
+        "good": "Ik maak geen muziek. Het internet werkt niet.",
+        "zh": "我不演奏音樂。網路不能用。"
+      },
+      {
+        "a": "Ik drink…",
+        "b": "Dan drink ik…",
+        "rule": "句首放時間詞，主詞移到動詞後面。",
+        "good": "Ik drink water. Dan drink ik water.",
+        "zh": "我喝水。那時我喝水。"
+      }
+    ]
+  },
+  "transcripts": {},
+  "guides": {
+    "plan": "<h1>每天一小輪</h1><p>選三、十或二十分鐘。先聽題、錄音，再挑一個卡點修正並重錄。隔天先蓋住示範回想。</p>",
+    "strategy": "<h1>先聽要求，再回答</h1><p>抓疑問詞與第二個要求。每項用一句簡單完整的話回答；圖片只說看得見的資訊。聽過、看提示和獨立回答分開記錄。</p>",
+    "templates": "<h1>模板是組句支架</h1><p>到模板與核心詞換條件練習。先回答頻率、時間、地點或原因，依題目選擇，不把所有題目背成同一句。</p>",
+    "rescue": "<h1>卡住時先說一小句</h1><p>先用熟悉的主詞與動詞，再補內容。忘記物品名稱可說第一或第二張圖；仍要回答其餘要求。示範與自評不是官方成績。</p>"
+  },
+  "mockExams": [
+    {
+      "id": "m4-1",
+      "exam": 4,
+      "num": 1,
+      "title": "每週游泳幾次",
+      "prompt": "Hoe vaak gaat u zwemmen? Vertel ook met wie u gaat.",
+      "task": "說你多常去游泳，並說和誰一起去。",
+      "checks": [
+        "游泳頻率",
+        "同行者"
+      ],
+      "answer": "Ik ga twee keer per week zwemmen. Meestal ga ik met een vriend.",
+      "translation": "我每週去游泳兩次。通常和一位朋友一起去。",
+      "minimal": "Ik zwem elke week. Ik ga met een vriend.",
+      "minParts": [
+        "Ik zwem elke week.",
+        "Ik ga met een vriend."
+      ],
+      "minTranslations": [
+        "我每週游泳。",
+        "我和朋友一起去。"
+      ],
+      "vocab": "zwemmen＝游泳；elke week＝每週；alleen＝獨自",
+      "tip": "Hoe vaak 不規定一定是兩次；elke zaterdag、soms、nooit 都可表達不同習慣。若不游泳，可補 Ik ga met niemand 或說明不去的原因；不要硬編同行者。",
+      "variant": "改成從不游泳，因為不會游泳。",
+      "variantAnswer": "Ik ga nooit zwemmen, want ik kan niet zwemmen. Ik ga dus met niemand.",
+      "source": "原創模擬（非官方）",
+      "type": "聽題",
+      "images": [],
+      "visualFacts": [],
+      "answerAlternatives": [
+        {
+          "nl": "Ik zwem één keer per week. Ik ga alleen.",
+          "zh": "一次＋獨自"
+        },
+        {
+          "nl": "Ik ga elke zaterdag met mijn zus zwemmen.",
+          "zh": "每週六＝每週一次，和姊妹同行"
+        },
+        {
+          "nl": "Ik zwem soms met vrienden.",
+          "zh": "Hoe vaak 未要求精確次數，可接受定性頻率"
+        },
+        {
+          "nl": "Ik ga nooit zwemmen. Ik kan niet zwemmen en ga dus met niemand.",
+          "zh": "零次可成立，也處理了同行者問題"
+        }
+      ],
+      "answerPolicy": "評估意思是否涵蓋要求，示範答案不是唯一答案。接受合理否定、不同選擇、同義詞與簡單轉述；不能僅靠命中關鍵字給分。時間長度不等於頻率。若題目明問每週幾次，定性 soms 需補明確頻率；單問 Hoe vaak 則可接受合理定性頻率。"
+    },
+    {
+      "id": "m4-5",
+      "exam": 4,
+      "num": 5,
+      "title": "孩子在公園玩球",
+      "prompt": "Wat doen de kinderen op de foto? Vertel ook waar zij zijn.",
+      "task": "根據圖片說孩子在做什麼，以及地點。",
+      "checks": [
+        "玩球／踢球",
+        "公園／草地"
+      ],
+      "answer": "De kinderen spelen voetbal in het park. Ze spelen samen op het gras.",
+      "translation": "孩子們在公園踢足球。他們一起在草地上玩。",
+      "minimal": "De kinderen spelen met een bal. Ze zijn in het park.",
+      "minParts": [
+        "De kinderen spelen met een bal.",
+        "Ze zijn in het park."
+      ],
+      "minTranslations": [
+        "孩子們在玩球。",
+        "他們在公園。"
+      ],
+      "vocab": "de bal＝球；het gras＝草地；samen＝一起",
+      "tip": "voetballen、voetbal spelen、met een bal spelen 都可。圖片無法證明他們每天練習，不要把自己編的頻率當可見事實。",
+      "variant": "把活動說具體一點，加入男孩踢球。",
+      "variantAnswer": "De jongen schopt tegen de bal. De kinderen spelen in het park.",
+      "source": "原創模擬（非官方）",
+      "type": "單圖",
+      "images": [
+        "m4-5.png"
+      ],
+      "visualFacts": [
+        "孩子在草地玩球"
+      ],
+      "answerAlternatives": [
+        {
+          "nl": "Ze voetballen in het park.",
+          "zh": "具體動詞"
+        },
+        {
+          "nl": "Ze spelen met een bal op het gras.",
+          "zh": "較簡單但同樣表達活動與地點"
+        }
+      ],
+      "answerPolicy": "評估意思是否涵蓋要求，示範答案不是唯一答案。接受合理否定、不同選擇、同義詞與簡單轉述；不能僅靠命中關鍵字給分。時間長度不等於頻率。若題目明問每週幾次，定性 soms 需補明確頻率；單問 Hoe vaak 則可接受合理定性頻率。"
+    }
+  ],
+  "media": {
+    "images": {
+      "m4-5.png": "media/original/m4-5.png"
+    },
+    "audio": {
+      "25eaa9949f96794d3561": "media/audio/25eaa9949f96794d3561.mp3",
+      "b26bb8ba78b8c05a8adb": "media/audio/b26bb8ba78b8c05a8adb.mp3",
+      "youmind-ec4578cc173835bb": "media/audio/youmind-ec4578cc173835bb.mp3",
+      "mock_mw_128": "media/audio/mock_mw_128.mp3",
+      "mock_m4_1_p": "media/audio/mock_m4_1_p.mp3",
+      "mock_m4_1_a": "media/audio/mock_m4_1_a.mp3",
+      "mock_m4_1_s": "media/audio/mock_m4_1_s.mp3",
+      "mock_m4_1_v": "media/audio/mock_m4_1_v.mp3",
+      "mock_m4_5_p": "media/audio/mock_m4_5_p.mp3",
+      "mock_m4_5_a": "media/audio/mock_m4_5_a.mp3",
+      "mock_m4_5_s": "media/audio/mock_m4_5_s.mp3",
+      "mock_m4_5_v": "media/audio/mock_m4_5_v.mp3",
+      "mock_mw_129": "media/audio/mock_mw_129.mp3",
+      "mock_mw_130": "media/audio/mock_mw_130.mp3",
+      "mock_mw_131": "media/audio/mock_mw_131.mp3",
+      "mock_mw_139": "media/audio/mock_mw_139.mp3",
+      "mock_mw_140": "media/audio/mock_mw_140.mp3",
+      "expansion_workshop_dit_base": "media/audio/expansion_workshop_dit_base.mp3",
+      "expansion_workshop_dit_front": "media/audio/expansion_workshop_dit_front.mp3",
+      "expansion_cue_simple": "media/audio/expansion_cue_simple.mp3",
+      "expansion_cue_natural": "media/audio/expansion_cue_natural.mp3"
+    },
+    "official": {}
+  },
+  "voice1": {
+    "vaak": "youmind-ec4578cc173835bb",
+    "zwemmen": "mock_mw_128",
+    "Hoe vaak gaat u zwemmen? Vertel ook met wie u gaat.": "mock_m4_1_p",
+    "Ik ga twee keer per week zwemmen. Meestal ga ik met een vriend.": "mock_m4_1_a",
+    "Ik zwem elke week. Ik ga met een vriend.": "mock_m4_1_s",
+    "Ik ga nooit zwemmen, want ik kan niet zwemmen. Ik ga dus met niemand.": "mock_m4_1_v",
+    "Wat doen de kinderen op de foto? Vertel ook waar zij zijn.": "mock_m4_5_p",
+    "De kinderen spelen voetbal in het park. Ze spelen samen op het gras.": "mock_m4_5_a",
+    "De kinderen spelen met een bal. Ze zijn in het park.": "mock_m4_5_s",
+    "De jongen schopt tegen de bal. De kinderen spelen in het park.": "mock_m4_5_v",
+    "elke week": "mock_mw_129",
+    "alleen": "mock_mw_130",
+    "voetballen": "mock_mw_131",
+    "de bal": "mock_mw_139",
+    "het gras": "mock_mw_140",
+    "Ik eet dit meestal tijdens de lunch.": "expansion_workshop_dit_base",
+    "Dit eet ik meestal tijdens de lunch.": "expansion_workshop_dit_front",
+    "簡單版示範。": "expansion_cue_simple",
+    "自然版示範。": "expansion_cue_natural"
+  },
+  "voice2": {
+    "samen": "25eaa9949f96794d3561",
+    "spelen": "b26bb8ba78b8c05a8adb"
+  },
+  "audioKeys": {
+    "vaak": "youmind-ec4578cc173835bb",
+    "samen": "25eaa9949f96794d3561",
+    "spelen": "b26bb8ba78b8c05a8adb",
+    "zwemmen": "mock_mw_128",
+    "Hoe vaak gaat u zwemmen? Vertel ook met wie u gaat.": "mock_m4_1_p",
+    "Ik ga twee keer per week zwemmen. Meestal ga ik met een vriend.": "mock_m4_1_a",
+    "Ik zwem elke week. Ik ga met een vriend.": "mock_m4_1_s",
+    "Ik ga nooit zwemmen, want ik kan niet zwemmen. Ik ga dus met niemand.": "mock_m4_1_v",
+    "Wat doen de kinderen op de foto? Vertel ook waar zij zijn.": "mock_m4_5_p",
+    "De kinderen spelen voetbal in het park. Ze spelen samen op het gras.": "mock_m4_5_a",
+    "De kinderen spelen met een bal. Ze zijn in het park.": "mock_m4_5_s",
+    "De jongen schopt tegen de bal. De kinderen spelen in het park.": "mock_m4_5_v",
+    "elke week": "mock_mw_129",
+    "alleen": "mock_mw_130",
+    "voetballen": "mock_mw_131",
+    "de bal": "mock_mw_139",
+    "het gras": "mock_mw_140"
+  },
+  "examSets": [
+    {
+      "storageId": 4,
+      "number": 1,
+      "kind": "original",
+      "questionCount": 2
+    }
+  ],
+  "product": {
+    "kind": "two-question-preview",
+    "questionCount": 2,
+    "formalExamCount": 1,
+    "audioRedistribution": "USER_DIRECTED_USE_SOURCE_RECORDED_RIGHTS_UNCONFIRMED",
+    "officialPracticeUrl": "https://www.inburgeren.nl/en/taking-the-integration-exam/practicing.jsp",
+    "payment": "not-integrated-download-candidate"
+  }
+}
